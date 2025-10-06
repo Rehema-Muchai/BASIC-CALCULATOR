@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Interactive JavaScript Calculator</title>
+        <link rel="stylesheet" href="calculator.css" />
+</head>
+
+<body>
+
+        <!-- Calculator Container -->
+        <div class="calculator">
+                <!-- Display Screen -->
+                <div class="display">
+                        <input type="text" id="display" readonly aria-label="Calculator display" />
+                </div>
+
+                <!-- Button Grid -->
+                <div class="buttons">
+                        <!-- Top Row -->
+                         <button class="btnnumber" onclick="appendToDisplay('1')">1</button>
+
+                        <button class="btnclear" onclick="clearDisplay()">C</button>
+                        <button class="btnclear" onclick="deleteLast()">⌫</button>
+                        <button class="btnoperator" onclick="appendToDisplay('/')" data-operator="/">÷</button>
+                        <button class="btnoperator" onclick="appendToDisplay('*')" data-operator="*">×</button>
+
+                        <!-- Number Rows -->
+                        <button class="btnnumber" onclick="appendToDisplay('7')">7</button>
+                        <button class="btnnumber" onclick="appendToDisplay('8')">8</button>
+                        <button class="btnnumber" onclick="appendToDisplay('9')">9</button>
+                        <button class="btnoperator" onclick="appendToDisplay('-')" data-operator="-">−</button>
+
+                        <button class="btnnumber" onclick="appendToDisplay('4')">4</button>
+                        <button class="btnnumber" onclick="appendToDisplay('5')">5</button>
+                        <button class="btnnumber" onclick="appendToDisplay('6')">6</button>
+                        <button class="btnoperator" onclick="appendToDisplay('+')" data-operator="+">+</button>
+
+                        <button class="btnnumber" onclick="appendToDisplay('1')">1</button>
+                        <button class="btnnumber" onclick="appendToDisplay('2')">2</button>
+                        <button class="btnnumber" onclick="appendToDisplay('3')">3</button>
+                        <button class="btnequals" onclick="calculate()">=</button>
+
+                        <button class="btnnumber zero" onclick="appendToDisplay('0')">0</button>
+                        <button class="btnnumber" onclick="appendToDisplay('.')">.</button>
+
+                        <button class="btnoperator" onclick="calculateSquareRoot()">√</button>
+                        <button class="btnoperator" onclick="calculateExponent()">x²</button>
+                        <button class="btnoperator" onclick="calculateSine()">sin</button>
+                        <button class="btnoperator" onclick="calculateCosine()">cos</button>
+
+                </div>
+        </div>
+
+        <!-- JavaScript File -->
+        <script src="calculator.js"></script>
+</body>
+
+</html>
